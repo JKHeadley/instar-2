@@ -1,5 +1,31 @@
 [
   {
+    "revision": 27,
+    "date": "2026-12-01",
+    "status": "draft",
+    "cause": {
+      "kind": "conversation",
+      "note": "Justin, Telegram 141385/152309 (security trade-offs and proportionality) and 141385/152329 (metered API spend), November 30, 2026. Verbatim from JKHeadley/instar#4187 at 70a6339e8ebc5bd87d0646a91f0ca3194f033863."
+    },
+    "changes": [
+      {
+        "what": "Add Rule 127, The Owner Approves Security Trade-offs.",
+        "why": "Carry the same ratified text into both rule books under Rule 119.",
+        "ref": "Justin, Telegram 141385/152309 (security trade-offs and proportionality) and 141385/152329 (metered API spend), November 30, 2026. Verbatim from JKHeadley/instar#4187 at 70a6339e8ebc5bd87d0646a91f0ca3194f033863."
+      },
+      {
+        "what": "Add Rule 128, Security Must Leave a Way Forward.",
+        "why": "Carry the same ratified text into both rule books under Rule 119.",
+        "ref": "Justin, Telegram 141385/152309 (security trade-offs and proportionality) and 141385/152329 (metered API spend), November 30, 2026. Verbatim from JKHeadley/instar#4187 at 70a6339e8ebc5bd87d0646a91f0ca3194f033863."
+      },
+      {
+        "what": "Add Rule 129, The Owner Approves Metered API Spend.",
+        "why": "Carry the same ratified text into both rule books under Rule 119.",
+        "ref": "Justin, Telegram 141385/152309 (security trade-offs and proportionality) and 141385/152329 (metered API spend), November 30, 2026. Verbatim from JKHeadley/instar#4187 at 70a6339e8ebc5bd87d0646a91f0ca3194f033863."
+      }
+    ]
+  },
+  {
     "revision": 24,
     "date": "2026-11-15",
     "status": "draft",
