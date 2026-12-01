@@ -1,7 +1,7 @@
 # Generated glossary
 
-Register generation: sha256:46d264efcb133048da74545c9cbb543a73b3a93fe5501951caf87236e5b42c4e
-Source commit: 81f2d50f59e1e5d9a31931ab7810d6968eee5cb0
+Register generation: sha256:0c40cc3a4aa2d21ee87c5611e08712068c6ce68c41b5d154e5607d05795ec1f0
+Source commit: 06fe899983b1d86aebb8af5b29551e0959e7acc3
 Extract vector: genesis:empty-extract
 Authority: shape-only; entering-force verification required at consumption.
 
@@ -11,7 +11,7 @@ For a document: merged to main. For an operator action: the structured request h
 the recorded decision of someone with operator standing for it. There is no third form. (Step
 one, PR #1.)
 
-Used by: rule:111, rule:90, rule:91
+Used by: rule:111, rule:127, rule:129, rule:90, rule:91
 
 ## blocking site
 
@@ -217,7 +217,7 @@ grants, exactly as it would check whether a colleague is allowed to ask for some
 org's rules, not by how the request is phrased or how senior the requester sounds. Three
 standings are enough for the rules written so far:
 
-Used by: rule:104, rule:4, rule:56
+Used by: rule:104, rule:127, rule:128, rule:129, rule:4, rule:56
 
 ## store
 
