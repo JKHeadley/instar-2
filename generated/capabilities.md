@@ -1,7 +1,7 @@
 # Capabilities
 
-Register generation: sha256:46d264efcb133048da74545c9cbb543a73b3a93fe5501951caf87236e5b42c4e
-Source commit: 81f2d50f59e1e5d9a31931ab7810d6968eee5cb0
+Register generation: sha256:0c40cc3a4aa2d21ee87c5611e08712068c6ce68c41b5d154e5607d05795ec1f0
+Source commit: 06fe899983b1d86aebb8af5b29551e0959e7acc3
 Extract vector: genesis:empty-extract
 Authority: shape-only; entering-force verification required at consumption.
 
