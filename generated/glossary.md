@@ -1,7 +1,7 @@
 # Generated glossary
 
-Register generation: sha256:46d264efcb133048da74545c9cbb543a73b3a93fe5501951caf87236e5b42c4e
-Source commit: 81f2d50f59e1e5d9a31931ab7810d6968eee5cb0
+Register generation: sha256:05a3f2c87e628873892dfe3586f38ecf0b7dd4029fa72c591751cb3fb1ecc338
+Source commit: a4eb7129cc31024f52e9361970b9f6eabdf118c9
 Extract vector: genesis:empty-extract
 Authority: shape-only; entering-force verification required at consumption.
 
