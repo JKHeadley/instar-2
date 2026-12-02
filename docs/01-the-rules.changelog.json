@@ -1,5 +1,26 @@
 [
   {
+    "revision": 28,
+    "date": "2026-12-01",
+    "status": "draft",
+    "cause": {
+      "kind": "conversation",
+      "note": "Justin approved both articles on December 1, 2026 at 18:07:17 PST. [Approval](https://t.me/c/3742343280/141385/152730) · [Proposal](https://t.me/c/3742343280/141385/152727). Approved document 5027205a-ac44-40f1-aeea-461fd95650d6, version 23699028-d353-44c6-977c-5f980e752135."
+    },
+    "changes": [
+      {
+        "what": "Rule 130 adds Claims Carry Their Evidence and Its Limits.",
+        "why": "Preserve the evidence and limits when agents relay or act on claims.",
+        "ref": "Justin approved both articles on December 1, 2026 at 18:07:17 PST. [Approval](https://t.me/c/3742343280/141385/152730) · [Proposal](https://t.me/c/3742343280/141385/152727). Approved document 5027205a-ac44-40f1-aeea-461fd95650d6, version 23699028-d353-44c6-977c-5f980e752135."
+      },
+      {
+        "what": "Rule 131 adds Deadlines Reflect the Work and the Wait.",
+        "why": "Tie estimates to the work and verified waits.",
+        "ref": "Justin approved both articles on December 1, 2026 at 18:07:17 PST. [Approval](https://t.me/c/3742343280/141385/152730) · [Proposal](https://t.me/c/3742343280/141385/152727). Approved document 5027205a-ac44-40f1-aeea-461fd95650d6, version 23699028-d353-44c6-977c-5f980e752135."
+      }
+    ]
+  },
+  {
     "revision": 24,
     "date": "2026-11-15",
     "status": "draft",
