@@ -1,5 +1,21 @@
 [
   {
+    "revision": 25,
+    "date": "2026-12-05",
+    "status": "draft",
+    "cause": {
+      "kind": "conversation",
+      "note": "Justin’s 2026-12-05 approval of the identical registry wording in JKHeadley/instar#4336, review 6208807461. The Instar 2.0 counterpart is draft."
+    },
+    "changes": [
+      {
+        "what": "Extend Rule 26 to require live outcome checks for project charters and standing reviews.",
+        "why": "Project activity was reported as alignment while the measured outcome remained off target.",
+        "ref": "Justin’s 2026-12-05 approval of the identical registry wording in JKHeadley/instar#4336, review 6208807461. The Instar 2.0 counterpart is draft."
+      }
+    ]
+  },
+  {
     "revision": 24,
     "date": "2026-11-15",
     "status": "draft",
