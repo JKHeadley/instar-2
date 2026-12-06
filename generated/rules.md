@@ -1,7 +1,7 @@
 # Generated rules
 
-Register generation: sha256:46d264efcb133048da74545c9cbb543a73b3a93fe5501951caf87236e5b42c4e
-Source commit: 81f2d50f59e1e5d9a31931ab7810d6968eee5cb0
+Register generation: sha256:c573745fb9e3d189095ff782e9ba54202eec6aff7e3ba1ad628b355c54f64268
+Source commit: 1c12508a6d436c733eaeb2f0d4810e3b9798cd9c
 Extract vector: genesis:empty-extract
 Authority: shape-only; entering-force verification required at consumption.
 
@@ -301,10 +301,10 @@ Terms: (none)
 
 ## 26. Verify the State, Not Its Symbol
 
-A detector must confirm the real state of the world, never a label, filename, or marker that merely stands for it.
+A detector must confirm the real state of the world, never a label, filename, or marker that merely stands for it. A project charter and a standing review each name the state of the world they exist to produce or maintain, the authoritative source for its current state, and the condition that counts as on target. Each standing review reads that source for the relevant subject and period before reporting health. A reading outside the target is reported as off target. When the source is unavailable or too stale to support the verdict, report the outcome as unknown and identify the missing evidence. Reports of work performed are evidence of activity.
 
 Check: A lint over detector sites. High value — one of the most common real failures.
-Terms: (none)
+Terms: term:standing
 
 ## 27. A Dispatch Withholds the Answer
 

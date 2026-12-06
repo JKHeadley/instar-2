@@ -1,7 +1,7 @@
 # Generated glossary
 
-Register generation: sha256:46d264efcb133048da74545c9cbb543a73b3a93fe5501951caf87236e5b42c4e
-Source commit: 81f2d50f59e1e5d9a31931ab7810d6968eee5cb0
+Register generation: sha256:c573745fb9e3d189095ff782e9ba54202eec6aff7e3ba1ad628b355c54f64268
+Source commit: 1c12508a6d436c733eaeb2f0d4810e3b9798cd9c
 Extract vector: genesis:empty-extract
 Authority: shape-only; entering-force verification required at consumption.
 
@@ -217,7 +217,7 @@ grants, exactly as it would check whether a colleague is allowed to ask for some
 org's rules, not by how the request is phrased or how senior the requester sounds. Three
 standings are enough for the rules written so far:
 
-Used by: rule:104, rule:4, rule:56
+Used by: rule:104, rule:26, rule:4, rule:56
 
 ## store
 

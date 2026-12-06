@@ -3,7 +3,7 @@
   "approvalBasis": "Repository replay publication pin; exact operator approval is recorded in PR/changelog history; replay has no entering-force authority.",
   "shape": "sha256:25ee29a3eac960ce783f87fe1cd329833c4643cab7cfa7195e44b09d363b688c",
   "documents": {
-    "docs/01-the-rules.md": "sha256:1ccb635b21572079a3130292c04a166b5fc120710f27c0afffeb3714034697a0",
+    "docs/01-the-rules.md": "sha256:4685e70aa4becef569cbd4ddc4debda7fc58aa976269198d9af89ae98dfa736e",
     "docs/02-the-register.md": "sha256:9e229cfae1fb784736286f72b16124a461e473f93cbe0e284cd75f1e7c282db5",
     "docs/03-the-glossary.md": "sha256:e1cacc55080a53478694c2f8c98bd2873ad1dcffc692d4cecb1345b31758b1e4",
     "docs/07-the-declarations.md": "sha256:be690d1a07a73287d36b4e3dff9d927271c1b94e5d90611b33b215b69408734b",
@@ -247,7 +247,7 @@
     },
     {
       "number": 26,
-      "declarationHash": "sha256:f05c046f4196feaf03e0f880adb660506ac188fc8bd46b0783b3e034e39d7147",
+      "declarationHash": "sha256:b25f735f14cd9f23dde7412725927c2a011a62d67d5c82e009b9e65f781cef44",
       "owner": "part-three-bootstrap:operator-policy-prerequisite"
     },
     {
