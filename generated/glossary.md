@@ -1,7 +1,7 @@
 # Generated glossary
 
-Register generation: sha256:46d264efcb133048da74545c9cbb543a73b3a93fe5501951caf87236e5b42c4e
-Source commit: 81f2d50f59e1e5d9a31931ab7810d6968eee5cb0
+Register generation: sha256:ec070c4c5fac259b46e998a514ff02b45e89592463e6bc6e5d07218f9c844bdf
+Source commit: 906a8c21faaebac20f527dddbfbcde12b2fb3841
 Extract vector: genesis:empty-extract
 Authority: shape-only; entering-force verification required at consumption.
 
@@ -11,7 +11,7 @@ For a document: merged to main. For an operator action: the structured request h
 the recorded decision of someone with operator standing for it. There is no third form. (Step
 one, PR #1.)
 
-Used by: rule:111, rule:90, rule:91
+Used by: rule:111, rule:132, rule:90, rule:91
 
 ## blocking site
 
@@ -46,7 +46,7 @@ A thing is *critical* for verification when, read
 from its profile: its `consequence` is `identity`, `security`, `money`, `control`, or `external`,
 **or** its `reversibility` is `irreversible`, **or** its `reach` is `world`.
 
-Used by: rule:38, rule:43
+Used by: rule:132, rule:38, rule:43
 
 ## dark
 
@@ -132,7 +132,7 @@ A principal holding *operator* standing for a scope. **In one conversation there
 exactly one** — the verified person the conversation is bound to. **Across the organization there
 may be several**, each for their scope. Both are true once operator is a standing.
 
-Used by: rule:101, rule:102, rule:103, rule:104, rule:117, rule:28, rule:4, rule:62, rule:79, rule:80, rule:81, rule:82, rule:88, rule:91, rule:93, rule:94, rule:98
+Used by: rule:101, rule:102, rule:103, rule:104, rule:117, rule:132, rule:28, rule:4, rule:62, rule:79, rule:80, rule:81, rule:82, rule:88, rule:91, rule:93, rule:94, rule:98
 
 ## pending-landing
 
@@ -160,7 +160,7 @@ Used by: rule:29
 
 Who or what does it touch?
 
-Used by: rule:104, rule:44, rule:56, rule:77, rule:80, rule:81, rule:91, rule:95, rule:97
+Used by: rule:104, rule:132, rule:44, rule:56, rule:77, rule:80, rule:81, rule:91, rule:95, rule:97
 
 ## register generation
 
@@ -217,14 +217,14 @@ grants, exactly as it would check whether a colleague is allowed to ask for some
 org's rules, not by how the request is phrased or how senior the requester sounds. Three
 standings are enough for the rules written so far:
 
-Used by: rule:104, rule:4, rule:56
+Used by: rule:104, rule:132, rule:4, rule:56
 
 ## store
 
 Any place state outlives the process that wrote it: a file, a database, a keychain
 entry, a remote service the system writes to. In-memory state is not a store. (Rules 7, 32, 33.)
 
-Used by: rule:33, rule:35, rule:40, rule:7
+Used by: rule:132, rule:33, rule:35, rule:40, rule:7
 
 ## surface
 
