@@ -4,6 +4,10 @@ _Generated from `01-the-rules.changelog.json` by `scripts/render-changelog.mjs` 
 The document itself reads as a first version; every change to it is recorded here, newest first,
 each linked to the git change that made it (rule 91).
 
+## Revision 25 · 2026-12-27 · draft — The owner approved revision 3 on November 21, 2026 (message 146917 in response to 146913).
+
+- **Rule 132 adds A Smaller Context Never Costs Coherence.** — The same obligations apply whenever a session loads or keeps less context. _(The owner approved revision 3 on November 21, 2026 (message 146917 in response to 146913).)_
+
 ## Revision 24 · 2026-11-15 · draft — Justin, topic 142440, 2026-11-15 22:01 PST: "I approve the constitution amendment doc" [source: telegram 142440/4516843644856181 2026-11-16T06:01:41Z], approving version 1 of the constitution amendments document (changes 1 to 8, exact text); origin: 142440/143245 (2026-11-14) and telegram 142440 2026-11-15 12:35 PST. Final-head GitHub code-owner approval and merge pending.
 
 - **Rule 10 names what an approval covered as a decision about meaning; a label may enforce only an authorized exact boundary; the design review records judge, floor and contrasting cases.** — Recognizing a repeated task by a fixed label is a decision about meaning made by a string. _(Justin, topic 142440, 2026-11-15 22:01 PST: "I approve the constitution amendment doc" [source: telegram 142440/4516843644856181 2026-11-16T06:01:41Z], approving version 1 of the constitution amendments document (changes 1 to 8, exact text); origin: 142440/143245 (2026-11-14) and telegram 142440 2026-11-15 12:35 PST. Final-head GitHub code-owner approval and merge pending.)_

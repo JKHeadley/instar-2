@@ -1,5 +1,21 @@
 [
   {
+    "revision": 25,
+    "date": "2026-12-27",
+    "status": "draft",
+    "cause": {
+      "kind": "conversation",
+      "note": "The owner approved revision 3 on November 21, 2026 (message 146917 in response to 146913)."
+    },
+    "changes": [
+      {
+        "what": "Rule 132 adds A Smaller Context Never Costs Coherence.",
+        "why": "The same obligations apply whenever a session loads or keeps less context.",
+        "ref": "The owner approved revision 3 on November 21, 2026 (message 146917 in response to 146913)."
+      }
+    ]
+  },
+  {
     "revision": 24,
     "date": "2026-11-15",
     "status": "draft",
