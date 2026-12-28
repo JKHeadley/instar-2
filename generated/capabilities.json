@@ -1,6 +1,6 @@
 {
-  "generation": "sha256:46d264efcb133048da74545c9cbb543a73b3a93fe5501951caf87236e5b42c4e",
-  "commit": "81f2d50f59e1e5d9a31931ab7810d6968eee5cb0",
+  "generation": "sha256:ec070c4c5fac259b46e998a514ff02b45e89592463e6bc6e5d07218f9c844bdf",
+  "commit": "906a8c21faaebac20f527dddbfbcde12b2fb3841",
   "launchers": {
     "bin/instar-production.mjs": [
       {
